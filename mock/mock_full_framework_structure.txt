@@ -1,0 +1,31 @@
+Dune-ShopSmart/
+│
+├── conftest.py
+├── pytest.ini
+├── requirements.txt
+│
+├── utils/
+│   ├── config.py
+│   ├── element_finder.py
+│   ├── universal_locators.py
+│   ├── api_client.py
+│   └── llm_helper.py
+│
+├── pages/
+│   ├── homepage.py
+│   ├── product_page.py
+│   └── cart_page.py
+│
+└── tests/
+    ├── frontend/
+    │   ├── test_homepage.py
+    │   ├── test_product_navigation.py
+    │   ├── test_add_to_cart.py
+    │
+    ├── backend/
+    │   └── test_products_api.py
+    │
+    └── llm/
+        ├── test_hallucination.py
+        ├── test_safety.py
+        └── test_fallback.py
